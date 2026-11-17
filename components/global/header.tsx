@@ -193,7 +193,7 @@ export function Header() {
                   {services.map((group,idx) => (
                     <div key={idx}>
                       <a
-                        href="#services"
+                        href={`/services#${group.slug}`}
                         onClick={() => {
                           setMobileServicesOpen(false);
                           setMobileOpen(false);
