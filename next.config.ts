@@ -1,12 +1,20 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-    images: {
-    unoptimized:true,
+  compress: true,
+  images: {
+    formats: ["image/avif", "image/webp"],
+    minimumCacheTTL: 86400,
+    dangerouslyAllowLocalIP: true,
     remotePatterns: [
       {
         protocol: "https",
         hostname: "images.unsplash.com",
+      },
+      {
+        protocol: "https",
+        hostname: "www.techsoftwebsolutions.com",
+        pathname: "/techsoft/demo/nomad/public/uploads/**",
       },
       {
         protocol: "http",
@@ -16,10 +24,11 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: "https",
-        hostname: "techsoftwebsolutions.com",
+        hostname: "**",
         pathname: "/techsoft/demo/nomad/public/upload/**",
       },
     ],
+    qualities: [25, 50, 75, 80, 100],
   },
 
   turbopack: {
