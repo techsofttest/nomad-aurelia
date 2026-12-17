@@ -27,6 +27,15 @@ const nextConfig: NextConfig = {
         hostname: "**",
         pathname: "/techsoft/demo/nomad/public/upload/**",
       },
+      {
+        protocol: "https",
+        hostname: "admin.nomadaurelia.com",
+        pathname: "/upload/**",
+      },{
+        protocol: "https",
+        hostname: "**",
+        pathname: "/upload/**",
+      },
     ],
     qualities: [25, 50, 75, 80, 100],
   },
