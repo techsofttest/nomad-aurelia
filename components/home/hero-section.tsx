@@ -92,7 +92,7 @@ export function HeroSection({hero}:{hero?:heroData}) {
             </LinkButton>
 
             <LinkButton
-              href="/services"
+              href="#services"
               variant="secondary"
               size="lg"
               onDark
